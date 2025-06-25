@@ -1,0 +1,21 @@
+
+# Ignore dataset
+leapGestRecog/
+
+# Ignore model files if needed
+model/
+*.h5
+
+# Ignore temporary, cache, and system files
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.DS_Store
+
+# Ignore Jupyter/IPython metadata
+.ipynb_checkpoints/
+
+# Ignore IDE/editor folders
+.vscode/
+.idea/
